@@ -698,26 +698,43 @@ body.dark-mode #backToTop {
 }
 /* FINANCIAL MANAGER BUTTON */
 
-.project-link {
-    display: inline-block;
+
+/* =================================
+   FINANCIAL MANAGER SOURCE CODE BUTTON
+================================= */
+
+.projects .projects-container .project-card a.project-link {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
     margin-top: 20px;
-    padding: 12px 22px;
+    padding: 12px 24px;
 
-    background: #4B362E;
-    color: #FAF7F2;
+    background-color: #4B362E !important;
+    color: #FAF7F2 !important;
 
-    text-decoration: none;
+    border: 1px solid #4B362E;
+    border-radius: 8px;
+
+    text-decoration: none !important;
     font-size: 14px;
     font-weight: 600;
 
-    border-radius: 8px;
-    border: 1px solid #4B362E;
-
+    cursor: pointer;
     transition: all 0.3s ease;
 }
 
-.project-link:hover {
-    background: #8B6F5C;
+.projects .projects-container .project-card a.project-link:hover {
+    background-color: #8B6F5C !important;
+    color: #FFFFFF !important;
+
     border-color: #8B6F5C;
     transform: translateY(-3px);
+}
+
+body.dark-mode .projects .projects-container .project-card a.project-link {
+    background-color: #A47D61 !important;
+    color: #FFFFFF !important;
+    border-color: #A47D61;
 }
