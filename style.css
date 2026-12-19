@@ -738,3 +738,109 @@ body.dark-mode .projects .projects-container .project-card a.project-link {
     color: #FFFFFF !important;
     border-color: #A47D61;
 }
+
+/* =================================
+   ABOUT ME - PREMIUM STYLE
+================================= */
+
+.about {
+    padding: 100px 10%;
+    position: relative;
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.about-content h2 {
+    font-size: 42px;
+    margin-bottom: 25px;
+    color: #4B362E;
+}
+
+.about-content h2 span {
+    color: #B99478;
+}
+
+.about-content > p:not(.section-label) {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #6F5A4D;
+    margin-bottom: 18px;
+    max-width: 850px;
+}
+
+.about-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 35px;
+}
+
+.about-info > div {
+    background: #F1E7DC;
+    padding: 25px;
+    border: 1px solid #E8D8C8;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.about-info > div:hover {
+    transform: translateY(-5px);
+    background: #E8D8C8;
+    box-shadow: 0 8px 20px rgba(75, 54, 46, 0.10);
+}
+
+.about-info h4 {
+    color: #8B6F5C;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.about-info p {
+    color: #4B362E;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* DARK MODE */
+
+body.dark-mode .about-content h2 {
+    color: #F1E7DC;
+}
+
+body.dark-mode .about-content > p:not(.section-label) {
+    color: #D5C3B2;
+}
+
+body.dark-mode .about-info > div {
+    background: #3B2B25;
+    border-color: #5A4338;
+}
+
+body.dark-mode .about-info h4 {
+    color: #C9A98C;
+}
+
+body.dark-mode .about-info p {
+    color: #F1E7DC;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 75px 7%;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+    }
+
+    .about-info {
+        grid-template-columns: 1fr;
+    }
+
+}
