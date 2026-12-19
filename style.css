@@ -1096,3 +1096,15 @@ body.dark-mode .skill-tags span {
     background: #6B5142;
     color: #FAF7F2;
 }
+/* SCROLL REVEAL ANIMATION */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
