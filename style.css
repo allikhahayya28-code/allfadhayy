@@ -528,3 +528,171 @@ body {
         transition-duration: 0.01ms !important;
     }
 }
+/* =================================
+   TYPING ANIMATION
+================================= */
+
+.typing-text {
+    color: #4B362E;
+    margin: 15px 0;
+}
+
+#typing {
+    color: #A47D61;
+}
+
+.cursor {
+    color: #A47D61;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+/* =================================
+   BACK TO TOP BUTTON
+================================= */
+
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+
+    width: 48px;
+    height: 48px;
+
+    background: #8B6F5C;
+    color: #FFFFFF;
+
+    border: none;
+    border-radius: 50%;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(15px);
+
+    transition: all 0.3s ease;
+
+    z-index: 999;
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#backToTop:hover {
+    background: #4B362E;
+    transform: translateY(-5px);
+}
+/* =================================
+   DARK MODE TOGGLE BUTTON
+================================= */
+
+.dark-mode-toggle {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid #B99478;
+    border-radius: 50%;
+
+    background: #FAF7F2;
+    color: #4B362E;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.3s ease;
+}
+
+.dark-mode-toggle:hover {
+    transform: rotate(20deg);
+    background: #E8D8C8;
+}
+
+
+/* =================================
+   DARK CHOCOLATE MODE
+================================= */
+
+body.dark-mode {
+    background: #241B18;
+    color: #F5E8DC;
+}
+
+body.dark-mode header,
+body.dark-mode .navbar {
+    background: #30231E;
+}
+
+body.dark-mode .navbar a {
+    color: #F5E8DC;
+}
+
+body.dark-mode .navbar a:hover,
+body.dark-mode .navbar a.active {
+    color: #C6A58C;
+}
+
+body.dark-mode .home,
+body.dark-mode .about,
+body.dark-mode .skills,
+body.dark-mode .projects,
+body.dark-mode .experience,
+body.dark-mode .contact {
+    background: #241B18;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode p {
+    color: #F5E8DC;
+}
+
+body.dark-mode .skill-card,
+body.dark-mode .project-card,
+body.dark-mode .experience-card {
+    background: #30231E;
+    border-color: #604839;
+}
+
+body.dark-mode .skill-card p,
+body.dark-mode .project-card p,
+body.dark-mode .experience-card p {
+    color: #D5C0AF;
+}
+
+body.dark-mode .footer {
+    background: #30231E;
+    color: #F5E8DC;
+}
+
+body.dark-mode .dark-mode-toggle {
+    background: #604839;
+    color: #FFFFFF;
+    border-color: #A47D61;
+}
+
+body.dark-mode #backToTop {
+    background: #A47D61;
+}
