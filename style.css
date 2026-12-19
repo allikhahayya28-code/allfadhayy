@@ -696,3 +696,28 @@ body.dark-mode .dark-mode-toggle {
 body.dark-mode #backToTop {
     background: #A47D61;
 }
+/* FINANCIAL MANAGER BUTTON */
+
+.project-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+
+    background: #4B362E;
+    color: #FAF7F2;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 8px;
+    border: 1px solid #4B362E;
+
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    background: #8B6F5C;
+    border-color: #8B6F5C;
+    transform: translateY(-3px);
+}
