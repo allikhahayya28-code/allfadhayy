@@ -129,3 +129,21 @@ if (backToTop) {
         });
     });
 }
+// =================================
+// SCROLL PROGRESS BAR
+// =================================
+
+const scrollProgress = document.getElementById("scrollProgress");
+
+window.addEventListener("scroll", () => {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+    const scrollPercent = docHeight > 0
+        ? (scrollTop / docHeight) * 100
+        : 0;
+
+    if (scrollProgress) {
+        scrollProgress.style.width = scrollPercent + "%";
+    }
+});

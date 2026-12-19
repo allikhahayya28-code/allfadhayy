@@ -1139,3 +1139,15 @@ body.dark-mode .skill-tags span {
     background: #A47D61;
     transform: translateY(-5px);
 }
+/* SCROLL PROGRESS BAR */
+
+#scrollProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(90deg, #8B6F5C, #B99478);
+    z-index: 9999;
+    transition: width 0.1s ease;
+}
