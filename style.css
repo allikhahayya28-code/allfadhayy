@@ -1313,13 +1313,16 @@ body.dark-mode .skill-tags span {
 }
 
 .hero-buttons .btn-outline {
-    background: transparent;
+    background: #FAF7F2;
     color: #8B6F5C;
+    border: 1.5px solid #8B6F5C;
 }
 
 .hero-buttons .btn-outline:hover {
     background: #8B6F5C;
-    color: white;
+    color: #FFFFFF;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(75, 54, 46, 0.18);
 }
 
 .hero-note {

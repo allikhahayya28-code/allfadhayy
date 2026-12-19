@@ -12,8 +12,9 @@
 </head>
 
 <body>
-<!-- SCROLL PROGRESS BAR -->
-<div id="scrollProgress"></div>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div id="scrollProgress"></div>
 
     <!-- NAVBAR -->
     <header>
@@ -30,232 +31,256 @@
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
-            <button id="darkModeToggle" class="dark-mode-toggle" aria-label="Toggle dark mode">
+            <button id="darkModeToggle"
+                    class="dark-mode-toggle"
+                    aria-label="Toggle dark mode">
                 🌙
             </button>
 
         </nav>
     </header>
 
-```html
-<!-- HOME -->
-<section class="home" id="home">
 
-    <div class="home-content fade-up">
+    <!-- HOME -->
+    <section class="home" id="home">
 
-        <p class="greeting">
-            PORTFOLIO <span>•</span> 2026
-        </p>
+        <div class="home-content fade-up">
 
-        <h1>
-            Hi, I'm <span>Allikha Fadhya Hayya</span>
-        </h1>
-
-        <h3 class="typing-text">
-            I'm a <span id="typing"></span><span class="cursor">|</span>
-        </h3>
-
-        <p>
-            A Computer Science student passionate about
-            technology, programming, and networking.
-            Constantly learning, exploring new ideas,
-            and turning knowledge into meaningful projects.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="#projects" class="btn">
-                Explore My Work ↗
-            </a>
-
-<a href="#contact" class="btn">
-    Get In Touch
-</a>                Get In Touch
-            </a>
-        </div>
-
-        <div class="hero-note">
-            <span>✦</span> Designed to create. Built to grow.
-        </div>
-
-    </div>
-
-</section>
-```
-
-
-<!-- ABOUT -->
-<section class="about" id="about">
-
-    <div class="about-wrapper fade-up">
-
-<div class="about-image">
-    <img src="foto.jpg" alt="Allikha Fadhya Hayya">
-
-    <div class="about-image-label">
-        COMPUTER SCIENCE STUDENT
-    </div>
-</div>
-        <div class="about-content">
-
-            <p class="section-label">GET TO KNOW ME</p>
-
-            <h2>About <span>Me</span></h2>
-
-            <p>
-                Hello! My name is Allikha Fadhya Hayya.
-                I am a Computer Science student at
-                Universitas Djuanda with a background
-                in Computer and Network Engineering.
+            <p class="greeting">
+                PORTFOLIO <span>•</span> 2026
             </p>
 
+            <h1>
+                Hi, I'm <span>Allikha Fadhya Hayya</span>
+            </h1>
+
+            <h3 class="typing-text">
+                I'm a <span id="typing"></span><span class="cursor">|</span>
+            </h3>
+
             <p>
-                I have an interest in programming,
-                web development, and computer networking.
-                I enjoy exploring new technologies,
-                learning new skills, and creating
-                meaningful digital projects.
+                A Computer Science student passionate about
+                technology, programming, and networking.
+                Constantly learning, exploring new ideas,
+                and turning knowledge into meaningful projects.
             </p>
 
-            <div class="about-info">
+            <div class="hero-buttons">
 
-                <div>
-                    <h4>EDUCATION</h4>
-                    <p>Universitas Djuanda</p>
-                </div>
+                <a href="#projects" class="btn">
+                    Explore My Work ↗
+                </a>
 
-                <div>
-                    <h4>MAJOR</h4>
-                    <p>Computer Science</p>
-                </div>
-
-                <div>
-                    <h4>BACKGROUND</h4>
-                    <p>Computer & Network Engineering</p>
-                </div>
-
-                <div>
-                    <h4>INTEREST</h4>
-                    <p>Programming & Networking</p>
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- SKILLS -->
-<section class="skills" id="skills">
-    <div class="skills-container fade-up">
-
-        <p class="section-label">WHAT I CAN DO</p>
-        <h2>My <span>Skills</span></h2>
-        <p class="skills-description">
-            Technologies and tools that I have learned and explored
-            throughout my journey in Computer Science.
-        </p>
-
-        <div class="skills-grid">
-
-            <!-- PROGRAMMING -->
-            <div class="skill-card">
-                <div class="skill-icon">01</div>
-                <h3>Programming</h3>
-                <p>Building and developing digital applications.</p>
-                <div class="skill-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>Java</span>
-                    <span>PHP</span>
-                    <span>C++</span>
-                </div>
-            </div>
-
-            <!-- NETWORKING -->
-            <div class="skill-card">
-                <div class="skill-icon">02</div>
-                <h3>Networking</h3>
-                <p>Computer networking and infrastructure.</p>
-                <div class="skill-tags">
-                    <span>MikroTik</span>
-                    <span>Cisco</span>
-                    <span>VLAN</span>
-                    <span>Fiber Optic</span>
-                    <span>Cabling</span>
-                </div>
-            </div>
-
-            <!-- TOOLS -->
-            <div class="skill-card">
-                <div class="skill-icon">03</div>
-                <h3>Tools & Platforms</h3>
-                <p>Tools used for development and technical projects.</p>
-                <div class="skill-tags">
-                    <span>VS Code</span>
-                    <span>NetBeans</span>
-                    <span>GitHub</span>
-                    <span>XAMPP</span>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-    
-<!-- PROJECTS -->
-<section class="projects" id="projects">
-
-    <div class="projects-content fade-up">
-
-        <p class="section-label">
-            MY RECENT WORK
-        </p>
-
-        <h2>My <span>Projects</span></h2>
-
-        <p class="projects-description">
-            Some projects I have worked on while
-            learning programming and web development.
-        </p>
-
-        <div class="projects-container">
-
-            <div class="project-card fade-up">
-
-                <div class="project-number">01</div>
-
-                <h3>FinancialManager</h3>
-
-                <p>
-                    A Java-based application designed
-                    to manage income, expenses, and
-                    financial reports.
-                </p>
-
-                <div class="project-tech">
-                    <span>Java</span>
-                    <span>NetBeans</span>
-                </div>
-
-                <a href="https://github.com/allikhahayya28-code/FinancialManager"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="project-link">
-                    View Source Code ↗
+                <a href="#contact" class="btn btn-outline">
+                    Get In Touch
                 </a>
 
             </div>
 
+            <div class="hero-note">
+                <span>✦</span> Designed to create. Built to grow.
+            </div>
+
         </div>
 
-    </div>
+    </section>
 
-</section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div class="about-wrapper fade-up">
+
+            <div class="about-image">
+
+                <img src="foto.jpg" alt="Allikha Fadhya Hayya">
+
+                <div class="about-image-label">
+                    COMPUTER SCIENCE STUDENT
+                </div>
+
+            </div>
+
+            <div class="about-content">
+
+                <p class="section-label">GET TO KNOW ME</p>
+
+                <h2>About <span>Me</span></h2>
+
+                <p>
+                    Hello! My name is Allikha Fadhya Hayya.
+                    I am a Computer Science student at
+                    Universitas Djuanda with a background
+                    in Computer and Network Engineering.
+                </p>
+
+                <p>
+                    I have an interest in programming,
+                    web development, and computer networking.
+                    I enjoy exploring new technologies,
+                    learning new skills, and creating
+                    meaningful digital projects.
+                </p>
+
+                <div class="about-info">
+
+                    <div>
+                        <h4>EDUCATION</h4>
+                        <p>Universitas Djuanda</p>
+                    </div>
+
+                    <div>
+                        <h4>MAJOR</h4>
+                        <p>Computer Science</p>
+                    </div>
+
+                    <div>
+                        <h4>BACKGROUND</h4>
+                        <p>Computer & Network Engineering</p>
+                    </div>
+
+                    <div>
+                        <h4>INTEREST</h4>
+                        <p>Programming & Networking</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+
+        <div class="skills-container fade-up">
+
+            <p class="section-label">WHAT I CAN DO</p>
+
+            <h2>My <span>Skills</span></h2>
+
+            <p class="skills-description">
+                Technologies and tools that I have learned and explored
+                throughout my journey in Computer Science.
+            </p>
+
+            <div class="skills-grid">
+
+                <!-- PROGRAMMING -->
+                <div class="skill-card">
+
+                    <div class="skill-icon">01</div>
+
+                    <h3>Programming</h3>
+
+                    <p>Building and developing digital applications.</p>
+
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Java</span>
+                        <span>PHP</span>
+                        <span>C++</span>
+                    </div>
+
+                </div>
+
+                <!-- NETWORKING -->
+                <div class="skill-card">
+
+                    <div class="skill-icon">02</div>
+
+                    <h3>Networking</h3>
+
+                    <p>Computer networking and infrastructure.</p>
+
+                    <div class="skill-tags">
+                        <span>MikroTik</span>
+                        <span>Cisco</span>
+                        <span>VLAN</span>
+                        <span>Fiber Optic</span>
+                        <span>Cabling</span>
+                    </div>
+
+                </div>
+
+                <!-- TOOLS -->
+                <div class="skill-card">
+
+                    <div class="skill-icon">03</div>
+
+                    <h3>Tools & Platforms</h3>
+
+                    <p>Tools used for development and technical projects.</p>
+
+                    <div class="skill-tags">
+                        <span>VS Code</span>
+                        <span>NetBeans</span>
+                        <span>GitHub</span>
+                        <span>XAMPP</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+
+        <div class="projects-content fade-up">
+
+            <p class="section-label">
+                MY RECENT WORK
+            </p>
+
+            <h2>My <span>Projects</span></h2>
+
+            <p class="projects-description">
+                Some projects I have worked on while
+                learning programming and web development.
+            </p>
+
+            <div class="projects-container">
+
+                <div class="project-card fade-up">
+
+                    <div class="project-number">01</div>
+
+                    <h3>FinancialManager</h3>
+
+                    <p>
+                        A Java-based application designed
+                        to manage income, expenses, and
+                        financial reports.
+                    </p>
+
+                    <div class="project-tech">
+                        <span>Java</span>
+                        <span>NetBeans</span>
+                    </div>
+
+                    <a href="https://github.com/allikhahayya28-code/FinancialManager"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View Source Code ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
 
 
     <!-- EXPERIENCE & CERTIFICATES -->
@@ -356,6 +381,7 @@
 
     </section>
 
+
     <!-- CONTACT -->
     <section class="contact" id="contact">
 
@@ -396,6 +422,7 @@
 
     </section>
 
+
     <!-- FOOTER -->
     <footer class="footer">
 
@@ -410,11 +437,14 @@
 
     </footer>
 
+
     <!-- BACK TO TOP BUTTON -->
     <button id="backToTop" title="Back to Top">
         ↑
     </button>
 
+
+    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
