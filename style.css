@@ -928,3 +928,145 @@ body.dark-mode .about-image-label {
         grid-template-columns: 1fr;
     }
 }
+
+/* =========================
+   SKILLS - PREMIUM STYLE
+========================= */
+
+.skills {
+    padding: 110px 10%;
+    background: #F3EAE0;
+}
+
+.skills-container {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.skills-container h2 {
+    font-size: 38px;
+    color: #4B362E;
+    margin-bottom: 15px;
+}
+
+.skills-container h2 span {
+    color: #A47D61;
+}
+
+.skills-description {
+    max-width: 550px;
+    margin: 0 auto 50px;
+    color: #806B5D;
+    line-height: 1.8;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+.skill-card {
+    padding: 30px;
+    background: #FAF7F2;
+    border: 1px solid #E8D8C8;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(75, 54, 46, 0.12);
+}
+
+.skill-icon {
+    color: #A47D61;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.skill-card h3 {
+    color: #4B362E;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: #806B5D;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.skill-tags span {
+    padding: 8px 12px;
+    background: #E8D8C8;
+    color: #4B362E;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .skills {
+        padding: 80px 7%;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container h2 {
+        font-size: 32px;
+    }
+}
+
+/* DARK MODE */
+
+body.dark-mode .skills {
+    background: #30231E;
+}
+
+body.dark-mode .skills-container h2 {
+    color: #F3EAE0;
+}
+
+body.dark-mode .skills-description {
+    color: #D1BBA8;
+}
+
+body.dark-mode .skill-card {
+    background: #49352C;
+    border-color: #6B5142;
+}
+
+body.dark-mode .skill-card h3 {
+    color: #F3EAE0;
+}
+
+body.dark-mode .skill-card p {
+    color: #D1BBA8;
+}
+
+body.dark-mode .skill-tags span {
+    background: #6B5142;
+    color: #FAF7F2;
+}
