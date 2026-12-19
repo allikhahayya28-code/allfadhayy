@@ -424,7 +424,9 @@ body {
 }
 
 /* ANIMATION */
-
+.fade-up {
+    animation: fadeUp 0.8s ease forwards;
+}
 @keyframes fadeUp {
     from {
         opacity: 0;
