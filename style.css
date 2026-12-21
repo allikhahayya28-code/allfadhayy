@@ -1231,7 +1231,10 @@ body.dark-mode #backToTop {
         transition-duration: 0.01ms !important;
     }
 }
-/* FIX CARD SKILLS NOMOR 4 DI LAPTOP */
+
+/* ================================
+   FIX CARD SKILLS NOMOR 4 DI LAPTOP
+================================ */
 
 @media (min-width: 769px) {
     .skills-grid > .productivity-card {
@@ -1239,5 +1242,88 @@ body.dark-mode #backToTop {
         width: 100% !important;
         max-width: 100% !important;
         justify-self: stretch !important;
+    }
+}
+/* ================================
+   WELCOME ANIMATION
+================================ */
+
+#welcome-screen {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #FAF7F2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#welcome-screen.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.welcome-content {
+    text-align: center;
+    animation: welcomeFade 1s ease;
+}
+
+.welcome-content h1 {
+    font-size: 55px;
+    color: #4B362E;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.welcome-content h1 span {
+    color: #B88968;
+}
+
+.welcome-content p {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #96735F;
+    margin-bottom: 30px;
+}
+
+.welcome-loader {
+    width: 220px;
+    height: 3px;
+    background: #E5D8CA;
+    margin: auto;
+    overflow: hidden;
+}
+
+.welcome-progress {
+    width: 0;
+    height: 100%;
+    background: #8B624B;
+    animation: welcomeLoading 1s ease forwards;
+}
+
+.welcome-content small {
+    display: block;
+    margin-top: 15px;
+    font-size: 11px;
+    color: #96735F;
+}
+
+@keyframes welcomeLoading {
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes welcomeFade {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
     }
 }

@@ -422,3 +422,19 @@ window.addEventListener("scroll", () => {
     }
 
 });
+// ================================
+// WELCOME ANIMATION
+// ================================
+
+window.addEventListener("load", function () {
+    const welcomeScreen = document.getElementById("welcome-screen");
+
+    setTimeout(function () {
+        welcomeScreen.classList.add("hide");
+
+        setTimeout(function () {
+            welcomeScreen.style.display = "none";
+        }, 800);
+
+    }, 1000);
+});
