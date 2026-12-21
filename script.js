@@ -225,13 +225,11 @@ function changeLanguage(language) {
 
 
     // Terjemahkan navbar
-    document.querySelectorAll(".navbar ul a").forEach((link, index) => {
-
-        if (navTranslations[language][index]) {
-            link.textContent = navTranslations[language][index];
-        }
-
-    });
+    document.querySelectorAll(".navbar ul a").forEach(link => {
+    link.textContent = link.getAttribute(
+        language === "en" ? "data-en" : "data-id"
+    );
+});
 
 
     // Ubah awalan typing animation
