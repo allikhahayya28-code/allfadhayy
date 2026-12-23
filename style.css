@@ -569,7 +569,6 @@ body {
     color: #FFFFFF;
     transform: translateY(-3px);
 }
-
 /* ================================
    PROJECTS
 ================================ */
@@ -1244,6 +1243,7 @@ body.dark-mode #backToTop {
         justify-self: stretch !important;
     }
 }
+
 /* ================================
    WELCOME ANIMATION
 ================================ */
@@ -1326,4 +1326,91 @@ body.dark-mode #backToTop {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+/* ================================
+   SOFT PARALLAX SCROLLING
+================================ */
+
+.parallax-element {
+    will-change: transform;
+    transition: transform 0.1s linear;
+}
+
+.hero,
+.about,
+.projects {
+    position: relative;
+    overflow: hidden;
+}
+
+/* FIX ABOUT IMAGE SIZE */
+
+@media (max-width: 900px) {
+    .about-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 380px;
+        margin: 0 auto;
+    }
+
+    .about-image img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+    }
+}
+/* NAVBAR ACTIVE UNDERLINE */
+
+.navbar ul a {
+    position: relative;
+    text-decoration: none;
+}
+
+.navbar ul a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: #a47755;
+    transition: width 0.3s ease;
+}
+
+.navbar ul a:hover::after,
+.navbar ul a.active::after {
+    width: 100%;
+}
+/* =================================
+   DIGITAL CLOCK
+================================= */
+
+.digital-clock {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #a47755;
+    background: rgba(164, 119, 85, 0.08);
+    padding: 9px 13px;
+    border: 1px solid rgba(164, 119, 85, 0.2);
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+#liveClock {
+    font-variant-numeric: tabular-nums;
+}
+.dark-mode-toggle {
+    margin-right: 8px;
+}
+
+.digital-clock {
+    display: flex;
+    align-items: center;
+    gap: 7px;
 }

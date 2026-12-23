@@ -1,4 +1,3 @@
-
 // =================================
 // ALLIKHA PORTFOLIO
 // JAVASCRIPT VERSION 5.1
@@ -6,16 +5,57 @@
 
 
 // =================================
-// MENU NAVBAR AKTIF
+// SMART NAVBAR
 // =================================
 
 const navLinks = document.querySelectorAll(".navbar ul a");
 
+const sections = document.querySelectorAll(
+    "section[id], header[id]"
+);
+
+// Klik navbar
 navLinks.forEach(link => {
     link.addEventListener("click", function () {
-        navLinks.forEach(item => item.classList.remove("active"));
+
+        navLinks.forEach(item => {
+            item.classList.remove("active");
+        });
+
         this.classList.add("active");
+
     });
+});
+
+// Active navbar saat scroll
+const sectionObserver = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+            const currentId = entry.target.getAttribute("id");
+
+            navLinks.forEach(link => {
+
+                link.classList.remove("active");
+
+                if (link.getAttribute("href") === `#${currentId}`) {
+                    link.classList.add("active");
+                }
+
+            });
+
+        }
+
+    });
+
+}, {
+    rootMargin: "-35% 0px -55% 0px"
+});
+
+sections.forEach(section => {
+    sectionObserver.observe(section);
 });
 
 
@@ -438,3 +478,29 @@ window.addEventListener("load", function () {
 
     }, 1000);
 });
+// =================================
+// DIGITAL CLOCK & DAY
+// =================================
+
+function updateClock() {
+
+    const clock = document.getElementById("liveClock");
+    const date = document.getElementById("liveDate");
+
+    const now = new Date();
+
+    if (clock) {
+        clock.textContent = now.toLocaleTimeString("en-GB");
+    }
+
+    if (date) {
+        date.textContent = now
+            .toLocaleDateString("en-US", {
+                weekday: "long"
+            })
+            .toUpperCase();
+    }
+}
+
+updateClock();
+setInterval(updateClock, 1000);
