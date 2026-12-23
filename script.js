@@ -319,7 +319,6 @@ englishBtn?.addEventListener("click", () => changeLanguage("en"));
 
 indonesiaBtn?.addEventListener("click", () => changeLanguage("id"));
 
-
 // =================================
 // SCROLL REVEAL ANIMATION
 // =================================
@@ -389,26 +388,180 @@ if (typingElement) {
     typeEffect();
 }
 
-
 // =================================
-// DARK MODE TOGGLE
+// DARK MODE TOGGLE + LOCAL STORAGE
 // =================================
 
 const darkModeToggle = document.getElementById("darkModeToggle");
+const themeSetting = document.getElementById("themeSetting");
 
+// Ambil tema tersimpan
+const savedTheme = localStorage.getItem("darkMode") === "true";
+
+function updateDarkMode(isDark) {
+
+    document.body.classList.toggle("dark-mode", isDark);
+
+    if (darkModeToggle) {
+        darkModeToggle.textContent = isDark ? "☀️" : "🌙";
+    }
+
+    if (themeSetting) {
+        themeSetting.checked = isDark;
+    }
+
+    // Simpan pilihan tema
+    localStorage.setItem("darkMode", isDark);
+
+}
+
+// Tombol Dark Mode di Navbar
 if (darkModeToggle) {
 
     darkModeToggle.addEventListener("click", function () {
 
-        document.body.classList.toggle("dark-mode");
+        const isDark = !document.body.classList.contains("dark-mode");
 
-        darkModeToggle.textContent =
-            document.body.classList.contains("dark-mode") ? "☀️" : "🌙";
+        updateDarkMode(isDark);
 
     });
 
 }
 
+// Checkbox Dark Mode di Settings
+if (themeSetting) {
+
+    themeSetting.addEventListener("change", function () {
+        updateDarkMode(this.checked);
+    });
+
+}
+
+// Terapkan tema tersimpan saat website dibuka
+updateDarkMode(savedTheme);
+
+// =================================
+// ABOUT WEBSITE MODAL
+// =================================
+
+const aboutMenu = document.querySelector('[data-menu="about"]');
+const aboutModal = document.getElementById("aboutModal");
+
+if (aboutMenu && aboutModal) {
+
+    aboutMenu.addEventListener("click", function () {
+
+        aboutModal.classList.add("show");
+        moreDropdown.classList.remove("show");
+
+    });
+    // =================================
+// CHANGELOG MODAL
+// =================================
+
+const changelogMenu = document.querySelector('[data-menu="changelog"]');
+const changelogModal = document.getElementById("changelogModal");
+
+if (changelogMenu && changelogModal) {
+
+    changelogMenu.addEventListener("click", function () {
+
+        changelogModal.classList.add("show");
+        moreDropdown.classList.remove("show");
+
+    });
+
+    document.querySelectorAll('[data-close="changelogModal"]').forEach(button => {
+
+        button.addEventListener("click", function () {
+            changelogModal.classList.remove("show");
+        });
+
+    });
+
+    changelogModal.addEventListener("click", function (event) {
+
+        if (event.target === changelogModal) {
+            changelogModal.classList.remove("show");
+        }
+
+    });
+
+}
+        // =================================
+// KEYBOARD SHORTCUTS MODAL
+// =================================
+
+const shortcutsMenu = document.querySelector('[data-menu="shortcuts"]');
+const shortcutsModal = document.getElementById("shortcutsModal");
+
+if (shortcutsMenu && shortcutsModal) {
+
+    // Buka popup
+    shortcutsMenu.addEventListener("click", function () {
+
+        shortcutsModal.classList.add("show");
+        moreDropdown.classList.remove("show");
+
+    });
+
+    // Tombol close
+    document.querySelectorAll('[data-close="shortcutsModal"]').forEach(button => {
+
+        button.addEventListener("click", function () {
+            shortcutsModal.classList.remove("show");
+        });
+
+    });
+
+    // Klik area luar popup
+    shortcutsModal.addEventListener("click", function (event) {
+
+        if (event.target === shortcutsModal) {
+            shortcutsModal.classList.remove("show");
+        }
+
+    });
+
+    // Tutup dengan Escape
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+            shortcutsModal.classList.remove("show");
+        }
+
+    });
+
+}
+
+    // Tombol close
+    document.querySelectorAll('[data-close="aboutModal"]').forEach(button => {
+
+        button.addEventListener("click", function () {
+            aboutModal.classList.remove("show");
+        });
+
+    });
+
+    // Klik area luar popup
+    aboutModal.addEventListener("click", function (event) {
+
+        if (event.target === aboutModal) {
+            aboutModal.classList.remove("show");
+        }
+
+    });
+
+    // Tutup dengan Escape
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+            aboutModal.classList.remove("show");
+        }
+
+    });
+
+}
 
 // =================================
 // BACK TO TOP BUTTON
@@ -508,3 +661,275 @@ function updateClock() {
 
 updateClock();
 setInterval(updateClock, 1000);
+// =================================
+// MORE MENU TOGGLE
+// =================================
+
+const moreMenuBtn = document.getElementById("moreMenuBtn");
+const moreDropdown = document.getElementById("moreDropdown");
+
+if (moreMenuBtn && moreDropdown) {
+
+    // Buka dan tutup dropdown
+    moreMenuBtn.addEventListener("click", function (event) {
+        event.stopPropagation();
+        moreDropdown.classList.toggle("show");
+    });
+
+    // Tutup saat klik di luar menu
+    document.addEventListener("click", function (event) {
+
+        if (!event.target.closest(".more-menu")) {
+            moreDropdown.classList.remove("show");
+        }
+
+    });
+
+    // Tutup dengan tombol Escape
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+            moreDropdown.classList.remove("show");
+        }
+
+    });
+
+}
+// =================================
+// SETTINGS MODAL
+// =================================
+
+const settingsMenu = document.querySelector('[data-menu="settings"]');
+const settingsModal = document.getElementById("settingsModal");
+
+if (settingsMenu && settingsModal) {
+
+    // Buka popup Settings
+    settingsMenu.addEventListener("click", function () {
+
+        settingsModal.classList.add("show");
+        moreDropdown.classList.remove("show");
+
+    });
+
+    // Tombol close
+    document.querySelectorAll('[data-close="settingsModal"]').forEach(button => {
+
+        button.addEventListener("click", function () {
+            settingsModal.classList.remove("show");
+        });
+
+    });
+
+    // Klik area luar popup
+    settingsModal.addEventListener("click", function (event) {
+
+        if (event.target === settingsModal) {
+            settingsModal.classList.remove("show");
+        }
+
+    });
+
+    // Tutup dengan Escape
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+            settingsModal.classList.remove("show");
+        }
+
+    });
+
+}
+// =================================
+// FONT SIZE SETTINGS
+// =================================
+
+const fontSizeSetting = document.getElementById("fontSizeSetting");
+
+// Ambil pengaturan yang tersimpan
+const savedFontSize = localStorage.getItem("fontSize") || "normal";
+
+function applyFontSize(size) {
+
+    document.body.classList.remove(
+        "font-small",
+        "font-large"
+    );
+
+    if (size === "small") {
+        document.body.classList.add("font-small");
+    }
+
+    if (size === "large") {
+        document.body.classList.add("font-large");
+    }
+
+    if (fontSizeSetting) {
+        fontSizeSetting.value = size;
+    }
+
+}
+
+// Terapkan pengaturan saat website dibuka
+applyFontSize(savedFontSize);
+
+// Simpan perubahan pilihan
+if (fontSizeSetting) {
+
+    fontSizeSetting.addEventListener("change", function () {
+
+        localStorage.setItem("fontSize", this.value);
+
+        applyFontSize(this.value);
+
+    });
+
+}
+
+// =================================
+// ANIMATION SETTINGS + LOCAL STORAGE
+// =================================
+
+const animationSetting = document.getElementById("animationSetting");
+
+// Ambil pengaturan tersimpan
+const savedAnimations = localStorage.getItem("animations") !== "false";
+
+function applyAnimationSettings(isEnabled) {
+
+    document.body.classList.toggle(
+        "reduce-animations",
+        !isEnabled
+    );
+
+    if (animationSetting) {
+        animationSetting.checked = isEnabled;
+    }
+
+    // Simpan pilihan pengunjung
+    localStorage.setItem("animations", isEnabled);
+
+}
+
+// Terapkan pengaturan saat website dibuka
+applyAnimationSettings(savedAnimations);
+
+// Simpan saat checkbox berubah
+if (animationSetting) {
+
+    animationSetting.addEventListener("change", function () {
+        applyAnimationSettings(this.checked);
+    });
+
+}
+// =================================
+// RESET ALL SETTINGS
+// =================================
+
+const resetSettingsBtn = document.getElementById("resetSettingsBtn");
+
+if (resetSettingsBtn) {
+
+    resetSettingsBtn.addEventListener("click", function () {
+
+        // Konfirmasi reset
+        const confirmReset = confirm(
+            "Are you sure you want to reset all settings?"
+        );
+
+        if (!confirmReset) return;
+
+        // Hapus semua preferensi
+        localStorage.removeItem("fontSize");
+        localStorage.removeItem("darkMode");
+        localStorage.removeItem("animations");
+
+        // Kembalikan ke pengaturan awal
+        applyFontSize("normal");
+        updateDarkMode(false);
+        applyAnimationSettings(true);
+
+        // Tutup popup Settings
+        settingsModal.classList.remove("show");
+
+    });
+
+}
+// =================================
+// EASTER EGG MODAL
+// =================================
+
+const easterEggMenu = document.querySelector('[data-menu="easteregg"]');
+const easterEggModal = document.getElementById("easterEggModal");
+const secretSurpriseBtn = document.getElementById("secretSurpriseBtn");
+
+if (easterEggMenu && easterEggModal) {
+
+    // Buka Easter Egg
+    easterEggMenu.addEventListener("click", function () {
+
+        easterEggModal.classList.add("show");
+        moreDropdown.classList.remove("show");
+
+    });
+
+    // Tutup popup
+    document.querySelectorAll('[data-close="easterEggModal"]').forEach(button => {
+
+        button.addEventListener("click", function () {
+            easterEggModal.classList.remove("show");
+        });
+
+    });
+
+    // Klik area luar popup
+    easterEggModal.addEventListener("click", function (event) {
+
+        if (event.target === easterEggModal) {
+            easterEggModal.classList.remove("show");
+        }
+
+    });
+
+}
+
+// Tombol kejutan
+if (secretSurpriseBtn) {
+
+    secretSurpriseBtn.addEventListener("click", function () {
+
+        this.textContent = "You are the surprise! ✨";
+
+        this.disabled = true;
+
+    });
+
+}
+// SECRET CODE CHALLENGE
+const secretCodeInput = document.getElementById("secretCodeInput");
+const unlockSecretBtn = document.getElementById("unlockSecretBtn");
+const secretHint = document.getElementById("secretHint");
+const secretUnlocked = document.getElementById("secretUnlocked");
+
+function checkSecretCode() {
+    const enteredCode = secretCodeInput.value.trim().toUpperCase();
+
+    if (enteredCode === "ALLIKHA28") {
+        secretUnlocked.classList.add("show");
+        secretHint.textContent = "Correct code! The secret is yours. ✨";
+        unlockSecretBtn.textContent = "Unlocked ✓";
+        unlockSecretBtn.disabled = true;
+        secretCodeInput.disabled = true;
+    } else {
+        secretHint.textContent = "Incorrect code. Try again! ✨";
+        secretCodeInput.value = "";
+    }
+}
+
+unlockSecretBtn.addEventListener("click", checkSecretCode);
+
+secretCodeInput.addEventListener("keydown", function(event) {
+    if (event.key === "Enter") {
+        checkSecretCode();
+    }
+});

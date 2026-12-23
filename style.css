@@ -1414,3 +1414,589 @@ body.dark-mode #backToTop {
     align-items: center;
     gap: 7px;
 }
+/* =================================
+   MORE MENU
+================================= */
+
+.more-menu {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.more-menu-btn {
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(164, 119, 85, 0.25);
+    border-radius: 8px;
+    background: rgba(164, 119, 85, 0.08);
+    color: #a47755;
+    font-size: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.more-menu-btn:hover {
+    background: #a47755;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.more-dropdown {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 220px;
+    padding: 8px;
+    background: #fffaf5;
+    border: 1px solid rgba(164, 119, 85, 0.2);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(80, 50, 30, 0.12);
+    z-index: 999;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: all 0.25s ease;
+}
+
+.more-dropdown.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-item {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 11px 12px;
+    border: none;
+    border-radius: 7px;
+    background: transparent;
+    color: #5c4030;
+    font-size: 13px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.dropdown-item span {
+    width: 20px;
+    color: #a47755;
+    font-size: 16px;
+    text-align: center;
+}
+
+.dropdown-item:hover {
+    background: rgba(164, 119, 85, 0.12);
+    padding-left: 16px;
+}
+/* =================================
+   ABOUT WEBSITE MODAL
+================================= */
+
+.more-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(35, 25, 18, 0.55);
+    backdrop-filter: blur(6px);
+    z-index: 9999;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.more-modal.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.more-modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    padding: 35px;
+    background: #fffaf5;
+    border: 1px solid rgba(164, 119, 85, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+}
+
+.more-modal.show .more-modal-content {
+    transform: translateY(0);
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    border: none;
+    background: transparent;
+    color: #8c6b52;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.modal-label {
+    color: #a47755;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.more-modal-content h2 {
+    margin: 12px 0;
+    color: #493729;
+    font-size: 25px;
+}
+
+.more-modal-content h2 span {
+    color: #a47755;
+}
+
+.more-modal-content p {
+    color: #806b5b;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.website-info {
+    display: grid;
+    gap: 12px;
+    padding: 18px;
+    background: #f7eee5;
+    border-radius: 12px;
+}
+
+.website-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.website-info span {
+    color: #a47755;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.website-info strong {
+    color: #493729;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.more-modal-content small {
+    display: block;
+    margin-top: 20px;
+    color: #a47755;
+    font-size: 11px;
+    text-align: center;
+}
+/* =================================
+   CHANGELOG MODAL
+================================= */
+
+.changelog-content {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.changelog-list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 25px;
+    padding-left: 20px;
+    border-left: 2px solid rgba(164, 119, 85, 0.25);
+}
+
+.changelog-item {
+    position: relative;
+    padding-left: 12px;
+}
+
+.changelog-item::before {
+    content: "";
+    position: absolute;
+    left: -27px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    background: #a47755;
+    border: 3px solid #fffaf5;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #a47755;
+}
+
+.changelog-item .version {
+    display: inline-block;
+    color: #a47755;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.changelog-item h3 {
+    color: #493729;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.changelog-item p {
+    color: #806b5b;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0;
+}
+/* =================================
+   KEYBOARD SHORTCUTS MODAL
+================================= */
+
+.shortcut-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.shortcut-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 15px;
+    background: #f7eee5;
+    border: 1px solid rgba(164, 119, 85, 0.12);
+    border-radius: 9px;
+}
+
+.shortcut-item span {
+    color: #5c4030;
+    font-size: 13px;
+}
+
+.shortcut-item kbd {
+    padding: 6px 10px;
+    background: #fffaf5;
+    border: 1px solid rgba(164, 119, 85, 0.25);
+    border-radius: 6px;
+    color: #a47755;
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    box-shadow: 0 2px 0 rgba(164, 119, 85, 0.15);
+}
+/* =================================
+   SETTINGS MODAL
+================================= */
+
+.settings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.setting-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 15px;
+    background: #f7eee5;
+    border: 1px solid rgba(164, 119, 85, 0.12);
+    border-radius: 10px;
+}
+
+.setting-item div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.setting-item strong {
+    color: #5c4030;
+    font-size: 13px;
+}
+
+.setting-item small {
+    color: #a47755;
+    font-size: 11px;
+}
+
+.setting-item select {
+    padding: 7px 10px;
+    border: 1px solid rgba(164, 119, 85, 0.3);
+    border-radius: 7px;
+    background: #fffaf5;
+    color: #5c4030;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.setting-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #a47755;
+    cursor: pointer;
+}
+/* =================================
+   FONT SIZE SETTINGS
+================================= */
+
+body.font-small {
+    font-size: 90%;
+}
+
+body.font-large {
+    font-size: 110%;
+}
+/* =================================
+   REDUCE ANIMATIONS
+================================= */
+
+body.reduce-animations *,
+body.reduce-animations *::before,
+body.reduce-animations *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+/* =================================
+   ANIMATION SETTINGS
+================================= */
+
+body.reduce-animations .fade-up,
+body.reduce-animations .fade-up.show {
+    opacity: 1;
+    transform: none;
+    transition: none !important;
+}
+/* =================================
+   DISABLE WELCOME ANIMATION
+================================= */
+
+body.reduce-animations .welcome-content {
+    animation: none !important;
+}
+
+body.reduce-animations .welcome-progress {
+    animation: none !important;
+    width: 100%;
+}
+
+body.reduce-animations #welcome-screen {
+    transition: none !important;
+}
+/* =================================
+   RESET SETTINGS BUTTON
+================================= */
+
+.reset-settings-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 13px 16px;
+
+    background: #f7eee5;
+    border: 1px solid rgba(164, 119, 85, 0.3);
+    border-radius: 9px;
+
+    color: #8b624b;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reset-settings-btn:hover {
+    background: #a47755;
+    color: #fffaf5;
+    border-color: #a47755;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(164, 119, 85, 0.2);
+}
+
+.reset-settings-btn:active {
+    transform: translateY(0);
+}
+/* =================================
+   EASTER EGG MODAL
+================================= */
+
+.secret-message {
+    position: relative;
+    margin-top: 22px;
+    padding: 25px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #f7eee5, #fffaf5);
+    border: 1px solid rgba(164, 119, 85, 0.25);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.secret-message > span {
+    display: inline-block;
+    color: #a47755;
+    font-size: 30px;
+    margin-bottom: 10px;
+    animation: secretGlow 2s ease-in-out infinite alternate;
+}
+
+.secret-message h3 {
+    color: #493729;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.secret-message p {
+    color: #806b5b;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+#secretSurpriseBtn {
+    margin-top: 18px;
+}
+
+@keyframes secretGlow {
+    from {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+
+    to {
+        transform: scale(1.2);
+        opacity: 1;
+    }
+}
+/* SECRET CODE CHALLENGE */
+.secret-challenge {
+    margin-top: 20px;
+    padding: 22px 18px;
+    background: #f7eee5;
+    border: 1px solid rgba(164, 119, 85, 0.2);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.challenge-icon {
+    display: block;
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.secret-challenge h3 {
+    color: #493729;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.secret-challenge p {
+    color: #806b5b;
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+#secretCodeInput {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid rgba(164, 119, 85, 0.3);
+    border-radius: 8px;
+    background: #fffaf5;
+    color: #493729;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    margin-bottom: 10px;
+}
+
+#secretCodeInput:focus {
+    border-color: #a47755;
+    box-shadow: 0 0 0 3px rgba(164, 119, 85, 0.12);
+}
+
+#unlockSecretBtn {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 8px;
+    background: #a47755;
+    color: #fffaf5;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#unlockSecretBtn:hover {
+    background: #8b624b;
+    transform: translateY(-2px);
+}
+
+#secretHint {
+    display: block;
+    margin-top: 12px;
+    color: #a47755;
+    font-size: 11px;
+}
+
+.secret-unlocked {
+    display: none;
+    margin-top: 18px;
+    padding: 17px;
+    background: #fffaf5;
+    border: 1px solid rgba(164, 119, 85, 0.25);
+    border-radius: 10px;
+}
+
+.secret-unlocked.show {
+    display: block;
+    animation: welcomeFade 0.5s ease;
+}
+
+.secret-unlocked > span {
+    color: #a47755;
+    font-size: 24px;
+}
+/* EASTER EGG TITLE */
+#easterEggModal .more-modal-content h2 {
+    font-size: 24px;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: break-word;
+}
+/* FIX EASTER EGG MODAL HEIGHT */
+#easterEggModal {
+    align-items: flex-start;
+    overflow-y: auto;
+    padding: 30px 15px;
+}
+
+#easterEggModal .more-modal-content {
+    margin: auto;
+    max-height: none;
+    overflow: visible;
+    width: 100%;
+    max-width: 520px;
+}

@@ -15,7 +15,285 @@
           href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 
-<body>
+    <!-- ABOUT WEBSITE MODAL -->
+<div class="more-modal" id="aboutModal">
+
+    <div class="more-modal-content">
+
+        <button class="modal-close" data-close="aboutModal">
+            &times;
+        </button>
+
+        <span class="modal-label">WEBSITE INFORMATION</span>
+
+        <h2>About This Website<span>.</span></h2>
+
+        <p>
+            Welcome to Allikha's personal portfolio.
+            This website showcases my journey, skills,
+            projects, and experiences in Computer Science
+            and Information Technology.
+        </p>
+
+        <div class="website-info">
+            <div>
+                <span>Developer</span>
+                <strong>Allikha Fadhya Hayya</strong>
+            </div>
+
+            <div>
+                <span>Category</span>
+                <strong>Personal Portfolio</strong>
+            </div>
+
+            <div>
+                <span>Built With</span>
+                <strong>HTML, CSS & JavaScript</strong>
+            </div>
+
+            <div>
+                <span>Design Theme</span>
+                <strong>Milk Chocolate & Cream</strong>
+            </div>
+        </div>
+
+        <small>Designed & developed with curiosity.</small>
+
+    </div>
+</div>
+       
+    
+<!-- CHANGELOG MODAL -->
+<div class="more-modal" id="changelogModal">
+
+    <div class="more-modal-content changelog-content">
+
+        <button class="modal-close" data-close="changelogModal">
+            &times;
+        </button>
+
+        <span class="modal-label">DEVELOPMENT HISTORY</span>
+
+        <h2>Website Changelog<span>.</span></h2>
+
+        <p>
+            A collection of updates and improvements
+            throughout the development of this portfolio.
+        </p>
+
+        <div class="changelog-list">
+
+            <div class="changelog-item">
+                <span class="version">VERSION 5.0</span>
+                <h3>Interactive Experience</h3>
+                <p>Added interactive navigation, live clock, and welcome animation.</p>
+            </div>
+
+            <div class="changelog-item">
+                <span class="version">VERSION 4.0</span>
+                <h3>Visual Enhancement</h3>
+                <p>Improved website design, animations, and responsive layout.</p>
+            </div>
+
+            <div class="changelog-item">
+                <span class="version">VERSION 3.0</span>
+                <h3>Portfolio Expansion</h3>
+                <p>Added skills, projects, and experience sections.</p>
+            </div>
+
+            <div class="changelog-item">
+                <span class="version">VERSION 1.0</span>
+                <h3>Initial Release</h3>
+                <p>The beginning of Allikha's personal portfolio website.</p>
+            </div>
+
+        </div>
+
+        <small>Every update is part of the learning journey.</small>
+
+    </div>
+
+</div>
+        <!-- KEYBOARD SHORTCUTS MODAL -->
+<div class="more-modal" id="shortcutsModal">
+
+    <div class="more-modal-content">
+
+        <button class="modal-close" data-close="shortcutsModal">
+            &times;
+        </button>
+
+        <span class="modal-label">QUICK NAVIGATION</span>
+
+        <h2>Keyboard Shortcuts<span>.</span></h2>
+
+        <p>
+            Navigate through this portfolio using
+            simple keyboard commands.
+        </p>
+
+        <div class="shortcut-list">
+
+            <div class="shortcut-item">
+                <span>Go to top</span>
+                <kbd>HOME</kbd>
+            </div>
+
+            <div class="shortcut-item">
+                <span>Go to bottom</span>
+                <kbd>END</kbd>
+            </div>
+
+            <div class="shortcut-item">
+                <span>Close popup</span>
+                <kbd>ESC</kbd>
+            </div>
+
+            <div class="shortcut-item">
+                <span>Open search</span>
+                <kbd>CTRL + K</kbd>
+            </div>
+
+        </div>
+
+        <small>Keyboard shortcuts for a better experience.</small>
+
+    </div>
+
+</div>
+        <!-- SETTINGS MODAL -->
+<div class="more-modal" id="settingsModal">
+
+    <div class="more-modal-content">
+
+        <button class="modal-close" data-close="settingsModal">
+            &times;
+        </button>
+
+        <span class="modal-label">PERSONAL PREFERENCES</span>
+
+        <h2>Website Settings<span>.</span></h2>
+
+        <p>
+            Customize your browsing experience.
+        </p>
+
+        <div class="settings-list">
+
+            <div class="setting-item">
+                <div>
+                    <strong>Font Size</strong>
+                    <small>Adjust website text size</small>
+                </div>
+
+                <select id="fontSizeSetting">
+                    <option value="normal">Normal</option>
+                    <option value="large">Large</option>
+                    <option value="small">Small</option>
+                </select>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <strong>Animations</strong>
+                    <small>Enable website animations</small>
+                </div>
+
+                <input type="checkbox" id="animationSetting" checked>
+            </div>
+
+            <div class="setting-item">
+                <div>
+                    <strong>Dark Mode</strong>
+                    <small>Switch website appearance</small>
+                </div>
+
+                <input type="checkbox" id="themeSetting">
+            </div>
+
+        </div>
+        <!-- RESET SETTINGS -->
+<button id="resetSettingsBtn" class="reset-settings-btn">
+    ↻ Reset All Settings
+</button>
+        <small>Your preferences, your experience.</small>
+
+    </div>
+
+</div>
+    <!-- EASTER EGG MODAL -->
+<div class="more-modal" id="easterEggModal">
+
+    <div class="more-modal-content">
+
+        <button class="modal-close" data-close="easterEggModal">
+            &times;
+        </button>
+
+        <span class="modal-label">A LITTLE SECRET</span>
+
+        <h2>You Found It<span>.</span></h2>
+
+        <p>
+            Not everything needs to be discovered.
+            Some things are meant to be explored.
+        </p>
+
+        <div class="secret-message">
+            <span>✦</span>
+            <h3>Keep Exploring!</h3>
+            <p>
+                Every line of code has a story.
+                Every mistake is part of learning.
+                And this portfolio is just the beginning.
+            </p>
+        </div>
+
+               <!-- SECRET CODE CHALLENGE -->
+        <div class="secret-challenge">
+
+            <span class="challenge-icon">🔐</span>
+
+            <h3>Unlock the Secret</h3>
+
+            <p>Some secrets are hidden in plain sight.</p>
+
+            <input
+                type="text"
+                id="secretCodeInput"
+                placeholder="Enter secret code..."
+                autocomplete="off"
+            >
+
+            <button id="unlockSecretBtn">
+                Unlock ✨
+            </button>
+
+            <small id="secretHint">
+                Hint: Think about the developer.
+            </small>
+
+            <div id="secretUnlocked" class="secret-unlocked">
+
+                <span>✦</span>
+                <h3>Congratulations!</h3>
+
+                <p>
+                    You found the hidden message.
+                    Keep exploring, keep learning,
+                    and never stop creating.
+                </p>
+
+            </div>
+
+        </div>
+
+        <small>Made with curiosity and creativity.</small>
+
+    </div>
+</div>
+
+
     <!-- WELCOME ANIMATION -->
     <div id="welcome-screen">
         <div class="welcome-content">
@@ -66,6 +344,40 @@
         <span class="clock-divider">|</span>
         <span id="liveClock">00:00:00</span>
     </div>
+
+        <!-- MORE MENU -->
+<div class="more-menu">
+
+    <button id="moreMenuBtn"
+            class="more-menu-btn"
+            aria-label="More options">
+        ⋮
+    </button>
+
+    <div class="more-dropdown" id="moreDropdown">
+
+        <button class="dropdown-item" data-menu="about">
+            <span>⌘</span> About Website
+        </button>
+
+        <button class="dropdown-item" data-menu="changelog">
+            <span>↻</span> Changelog
+        </button>
+
+        <button class="dropdown-item" data-menu="shortcuts">
+            <span>⌨</span> Keyboard Shortcuts
+        </button>
+
+        <button class="dropdown-item" data-menu="settings">
+            <span>⚙</span> Settings
+        </button>
+
+        <button class="dropdown-item" data-menu="easteregg">
+            <span>✦</span> Easter Egg
+        </button>
+
+    </div>
+</div>
         </nav>
     </header>
 
