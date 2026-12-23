@@ -478,8 +478,9 @@ window.addEventListener("load", function () {
 
     }, 1000);
 });
+
 // =================================
-// DIGITAL CLOCK & DAY
+// LIVE DATE & TIME
 // =================================
 
 function updateClock() {
@@ -489,16 +490,19 @@ function updateClock() {
 
     const now = new Date();
 
+    // Jam sesuai perangkat pengunjung
     if (clock) {
         clock.textContent = now.toLocaleTimeString("en-GB");
     }
 
+    // Hari dan tanggal otomatis
     if (date) {
-        date.textContent = now
-            .toLocaleDateString("en-US", {
-                weekday: "long"
-            })
-            .toUpperCase();
+        date.textContent = now.toLocaleDateString("en-GB", {
+            weekday: "long",
+            day: "2-digit",
+            month: "short",
+            year: "numeric"
+        }).toUpperCase();
     }
 }
 
